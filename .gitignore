@@ -1,0 +1,21 @@
+# Compiled binaries
+csvvalid
+csvvalid_aio
+csvvalid_uring
+csvvalid_concurrent
+csvvalid_concurrent_aio
+csvvalid_threaded
+csvvalid_threaded_sqpoll
+
+# Generated CSV test data (large files)
+csvdata/
+csvdata_large/
+
+# Build artifacts
+*.o
+*.lo
+*.la
+*.a
+.libs/
+_libs/
+autom4te.cache/
